@@ -96,6 +96,7 @@ Save to a temporary file first, preview it, then replace the original.
 
 - Limit the palette, with 3 to 5 shades per material, and shift the hue between shades instead of only changing the brightness.
 - Choose one light source and keep it for the whole sprite.
+- On the lit side, color the outline with a dark shade of the material it surrounds, and keep the darkest color for the shadow side and the overlaps.
 - Put separate parts (outline, fill, highlights) on named layers so that they stay easy to retouch.
 
 ## Reference
